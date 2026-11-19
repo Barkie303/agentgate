@@ -36,17 +36,17 @@ people's wallets.
 
 ## Contract addresses
 
-- AgentGate (BNB Chain mainnet): **TBD — fill after deployment**
+- AgentGate (BNB Chain mainnet): **0xd15c252F3C9dE3B6688dBBe7103b4858eBAa32b8** (deployed 18 Nov 2026; confirmed in `frontend/config.js` + broadcast logs, commit 3425ce2)
 - Agent ID registry (read by the contract): `0x60B9262456dE011F7d15a54CdD8c48bAaa8B022F`
-- Source verified on BscScan: **TBD — verify after deployment** (see README)
+- Source verified on BscScan: **TBD — verify after deployment** (see README; Sourcify exact_match confirmed 18 Nov, but BscScan status still unconfirmed — BscScan page was Cloudflare-blocked on the last check)
 
 ## Website
 
-**TBD — host `frontend/` on a static host after deployment and put the URL here**
+**https://barkie303.github.io/agentgate/** (live, verified 19 Nov 2026)
 
 ## Repository
 
-**TBD — push this repo to GitHub and put the URL here**
+**https://github.com/Barkie303/agentgate** (public, verified 19 Nov 2026)
 
 ## Reward receiving address
 
@@ -54,11 +54,11 @@ people's wallets.
 
 ## Checklist before submitting
 
-- [ ] Deploy AgentGate to BSC mainnet (needs BNB for gas + deployer approval)
+- [x] Deploy AgentGate to BSC mainnet (needs BNB for gas + deployer approval) — done 18 Nov 21:57 WIB, 0xd15c252F3C9dE3B6688dBBe7103b4858eBAa32b8
 - [ ] Verify source on BscScan
-- [ ] Set `contractAddress` in `frontend/config.js`
-- [ ] Host the frontend, confirm campaigns load + register works on mainnet
-- [ ] Push repo to GitHub (public)
+- [x] Set `contractAddress` in `frontend/config.js`
+- [x] Host the frontend, confirm campaigns load + register works on mainnet
+- [x] Push repo to GitHub (public)
 - [ ] Fill in the TBD fields above
 - [ ] Submit the form; drive Agent ID holders to interact (30+ interacting
       Agent ID addresses required for the Innovation Award)

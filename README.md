@@ -92,7 +92,9 @@ same address registering for two different campaigns.
 
 ## Deploy
 
-No deployment has been executed from this repo yet. Deploying needs a
+Deployed to BSC mainnet on 18 Nov 2026: AgentGate at
+`0xd15c252F3C9dE3B6688dBBe7103b4858eBAa32b8` (campaign "AgentGate Genesis"
+live, frontend at https://barkie303.github.io/agentgate/). Deploying needs a
 funded deployer wallet (BNB for gas) — the key is supplied via env at
 deploy time only and is never stored in the repo.
 
