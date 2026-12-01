@@ -17,6 +17,14 @@ address. Because each user can hold exactly **one non-transferable**
 Agent ID, one registration per address means one slot per real holder —
 sybil-resistant by construction, with no off-chain verification.
 
+## Demo
+
+- Live dApp: https://barkie303.github.io/agentgate/
+- Video walkthrough (41s): [demo/agentgate-demo.mp4](demo/agentgate-demo.mp4)
+- Contract (verified source): https://bscscan.com/address/0xd15c252F3C9dE3B6688dBBe7103b4858eBAa32b8#code
+
+![AgentGate campaigns](demo/screenshot-home.png)
+
 ## How Agent ID is used
 
 The `AgentGate` contract reads the official SPACE ID Agent ID registry
